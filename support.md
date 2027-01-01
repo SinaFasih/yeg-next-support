@@ -22,3 +22,7 @@ If you dismissed a card during its time window, open that trip in **Recurring tr
 Useful details include your YEG Next version, iOS version, stop number, route, and the Edmonton date and time. Remove personal information from screenshots before sharing them.
 
 [Report a problem on GitHub](https://github.com/SinaFasih/yeg-next-support/issues). Reports are public. Keep personal information out of your report.
+
+## Support development
+
+If you find YEG Next useful, you can [leave an optional tip on Ko-fi](https://ko-fi.com/L1G72D0EG1) to support future updates. All app features are available to everyone.
