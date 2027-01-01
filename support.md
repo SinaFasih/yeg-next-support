@@ -17,11 +17,11 @@ Open a stop and tap **Add to Recurring trips**. Choose the routes, directions, d
 
 If you dismissed a card during its time window, open that trip in **Recurring trips** and tap **Resume for Today** when available.
 
-## Report a problem
+## Feedback and bug reports
 
-Useful details include your YEG Next version, iOS version, stop number, route, and the Edmonton date and time. Remove personal information from screenshots before sharing them.
+Please email [sinafasih95@gmail.com](mailto:sinafasih95@gmail.com) to share feedback or report a bug.
 
-[Report a problem on GitHub](https://github.com/SinaFasih/yeg-next-support/issues). Reports are public. Keep personal information out of your report.
+For bug reports, include your YEG Next version, iOS version, stop number, route, and the Edmonton date and time, if relevant. Remove personal information from screenshots before sharing them.
 
 ## Support development
 
